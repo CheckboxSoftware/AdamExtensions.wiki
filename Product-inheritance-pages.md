@@ -1,4 +1,3 @@
-# Intro
 Using ADAM Products API, you can setup field definition inheritance so that field values from a product in the global catalog is automatically updated on all products in the local catalog.
 
 Unfortunately this information can only be viewed or set via the Products command line tool or via your custom code that will use the Products API.
