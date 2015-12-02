@@ -7,7 +7,7 @@ Every ADAM extensions requires the installation steps below to be run. Additiona
 ```xml
 <studioExtensions>
   <providers>
-	<add type="CbxSw.AdamExtensions.ConfigStudio.StudioStartup, CbxSw.AdamExtensions.ConfigStudio" />
+	<add type="CbxSw.AdamExtensions.ConfigStudio.Startup, CbxSw.AdamExtensions.ConfigStudio" />
   </providers>
 </studioExtensions>
 ```
