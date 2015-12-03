@@ -2,3 +2,6 @@
 * [Product inheritance pages](Product-inheritance-pages)
  * [Installation steps](Product-inheritance-pages---Installation-steps)
  * [How it works](Product-inheritance-pages-how-it-works)
+* [View active users](View-Active-Users)
+ * [Installation steps](Active-Users-Installation-steps)
+ * [How it works](Active-Users-how-it-works)
