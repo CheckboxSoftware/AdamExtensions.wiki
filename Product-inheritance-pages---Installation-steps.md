@@ -17,6 +17,21 @@ Typing in the URL manually works fine, but it's always nice to have a menu that 
 * Save this
 * Now comes the hard part: As the menu is constructed by calling a web service that returns JSON and your browser caches that JSON, it might be a bit hard to see the change showing up. Try stuff like logging off and clearing your browser's cache.
 
+## Enabling the search box
+In the System studio there is a search bar. There you can select the type of object you want to search, followed by a search expression or item name. You can enable this for field inheritance. To do that you can follow these steps:
+* Browse to your System studio
+* Browse to the system value of the setting called .configStudioSearchContexts
+* In the xml of the setting: add the xml below (the search providers are displayed in order, so put it wherever it feels right to you)
+```xml
+<add id="FieldInheritance" searchProvider="FieldDefinitions" searchTemplate="name = ?" userFriendlyIdentifier="Name">
+  <actions>
+    <add id="ViewAll" type="Link" url="" />
+  </actions>
+  <template><![CDATA[ <div class='title'>{= name } ({= label })</div><div><span class='label'>Type</span>{= dataType }</div><div><span class='label'>Scope</span>{= scope }</div> ]]></template>
+</add>
+```
+If you now refresh your page (maybe you'll need to clear your browser's cache) you should be able to select field inheritance definition from your search box. You can now type in the name of the field or use a (field definition based) search expression.
+
 ## Adding translations
 Although the pages work just fine without the translations, it is nice to see a real label instead of EditPage.Purpose.
 * Open a command line on your ADAM server
