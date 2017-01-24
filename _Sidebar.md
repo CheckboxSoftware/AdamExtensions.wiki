@@ -5,3 +5,5 @@
 * [View active users](View-Active-Users)
  * [Installation steps](Active-Users-Installation-steps)
  * [How it works](Active-Users-how-it-works)
+* [Full name search in UserListField](CustomUserListFieldControlBuilder)
+ * [Installation steps](CustomUserListFieldControlBuilder-Installation-steps)
